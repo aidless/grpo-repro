@@ -26,7 +26,7 @@
 
 ## 30-second verification
 
-环境：`pip install -r requirements.txt`。该固定版本清单（`torch==2.14.1` / `transformers==5.17.0` 等）**未在干净环境验证过**——本机对 pypi.org 的探测超时，能否解析未知；若安装失败请开 issue 回报。
+环境：`pip install -r requirements.txt`。原始实验使用 NumPy 2.5.2。当前清单使用 2.5.4，已验证离线汇总与绘图，未重跑训练。该固定版本清单（`torch==2.14.1` / `transformers==5.17.0` 等）**未在干净环境验证过**——本机对 pypi.org 的探测超时，能否解析未知；若安装失败请开 issue 回报。
 
 **不需要权重，clone 完就能跑（CPU，秒级）**：
 
