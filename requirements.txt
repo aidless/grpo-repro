@@ -1,4 +1,4 @@
-# 实测环境（2026-11-05, RTX 3060 Laptop 6GB / Python 3.12.3）
+# 安装清单基于实测环境（2026-11-05, RTX 3060 Laptop 6GB / Python 3.12.3）
 torch==2.14.1
 transformers==5.17.0
 trl==1.17.1
@@ -6,5 +6,6 @@ peft==0.21.2
 datasets==5.1.0
 accelerate==1.15.0
 matplotlib==3.11.2
-numpy==2.5.2
+# 原始实验使用 numpy==2.5.2。以下补丁版已用存档日志验证离线汇总和绘图。
+numpy==2.5.4
 PyYAML==6.0.3
