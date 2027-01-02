@@ -1,5 +1,6 @@
 # 安装清单基于实测环境（2026-11-05, RTX 3060 Laptop 6GB / Python 3.12.3）
 torch==2.14.1
+# 原实验使用 transformers==5.17.0。以下版本用于兼容性复核。
 transformers==5.25.0
 trl==1.17.1
 peft==0.21.2
